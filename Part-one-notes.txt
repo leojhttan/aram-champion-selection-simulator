@@ -1,0 +1,13 @@
+0. Started at approximately 2:30 pm
+1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+After around an hour of reading an official documentation for JavaScript modules, I didn't know that JavaScript can have multiple different scripts in one HTML file. 
+Also I learned that those multiple different scripts in that one HTML file exist in the same global scope. 
+I honestly don't know why you would ever need more than one script in modern-day JS, but I guess this is something to watch out for and something to learn (because maybe later down the line this is important).
+2. I need to create a plan on how to display the League of Legends champions. 
+I think what I want to do for now is to create the entire list of League of Legends champions in a text file and then get JavaScript to import that file. 
+Once I can import that file, I want to be able to parse the information and display the champions on the screen. 
+Afterwards, I have to figure out if I can use a built-in random library so I can use a randomizer function and display a random champion from the given list. 
+Also, I need an interactive button to allow the user to randomize the champion.
+Also, I need to display a counter to display how many times that champion has appeared. 
+Also, I want to display a list of the champion that has appeared in a sequential order. 
+For now, all this can be text-based, and I'll figure out how to display the images later. 
