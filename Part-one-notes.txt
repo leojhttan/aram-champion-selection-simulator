@@ -11,3 +11,8 @@ Also, I need an interactive button to allow the user to randomize the champion.
 Also, I need to display a counter to display how many times that champion has appeared. 
 Also, I want to display a list of the champion that has appeared in a sequential order. 
 For now, all this can be text-based, and I'll figure out how to display the images later. 
+3. At 4:30 pm, I started to actually find pieces of code and verify them from official documentation.
+4. I took a break and restarted my session at around 5:15pm ish
+5. Apparently, the fetch api is the only way to import text files in js. 
+6. At 6:20pm, I was able to determine a "Failed to parse URL from ./lol-champions-data/list-of-champions.txt" error message from the debugger.
+7. At 10pm, I went back to debugging, and it turns out that I needed a baseURL, and I needed to get rid of the period that was in front of the slash of listOfChampionsFilePath variable in order to run the program.
