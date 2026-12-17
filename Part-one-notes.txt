@@ -1,5 +1,5 @@
-0. Started at approximately 2:30 pm
-1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+2026-12-14
+1. Started at approximately 2:30 pm, https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
 After around an hour of reading an official documentation for JavaScript modules, I didn't know that JavaScript can have multiple different scripts in one HTML file. 
 Also I learned that those multiple different scripts in that one HTML file exist in the same global scope. 
 I honestly don't know why you would ever need more than one script in modern-day JS, but I guess this is something to watch out for and something to learn (because maybe later down the line this is important).
@@ -16,3 +16,10 @@ For now, all this can be text-based, and I'll figure out how to display the imag
 5. Apparently, the fetch api is the only way to import text files in js. 
 6. At 6:20pm, I was able to determine a "Failed to parse URL from ./lol-champions-data/list-of-champions.txt" error message from the debugger.
 7. At 10pm, I went back to debugging, and it turns out that I needed a baseURL, and I needed to get rid of the period that was in front of the slash of listOfChampionsFilePath variable in order to run the program.
+
+2026-12-15
+1. At 4pm, I tried putting the parsing logic into a function, but I couldn't get it run because I encountered another error "Response status: undefined". Therefore, I had to figure out and learn about the idea of Promises.
+2. I eventually found this video https://www.youtube.com/watch?v=A5PiecCRnE0, and it explained everything that I needed to know.
+
+2026-12-17
+1. At around 3pm, I fixed parsing issue, but now I need to be able to display those champions on the screen.
